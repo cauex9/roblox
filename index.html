@@ -1,0 +1,781 @@
+<!DOCTYPE html><!--[if IE 8]><html class="ie8" ng-app="robloxApp"><![endif]--><!--[if gt IE 8]><!--><html lang="pt"><!--<![endif]--><head data-machine-id="6c0598f0-36d4-413b-838e-3b000df49215">
+    <!-- MachineID: 6c0598f0-36d4-413b-838e-3b000df49215 -->
+    <title>Comprar Robux</title>
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge,requiresActiveX=true">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Roblox Corporation">
+<meta name="description" content="Robux permitem que você compre melhorias para seu avatar ou compre habilidades especiais em experiências.">
+<meta name="keywords" content="jogos grátis, jogos online, jogos de construção, mundos virtuais, mmo grátis, nuvem de jogos, motor de física">
+
+    <meta name="apple-itunes-app" content="app-id=431946152">
+
+
+    <link rel="apple-touch-icon" href="images/7c5fe83dffa97250aaddd54178900ea7.png">
+
+
+<script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"Organization","name":"Roblox","email":"info@roblox.com","url":"https://www.roblox.com/","image":"https://images.rbxcdn.com/fc3f3e3158fc20ebb5ccc972064ebfe6.png","logo":"https://images.rbxcdn.com/fc3f3e3158fc20ebb5ccc972064ebfe6.png","sameAs":["https://www.facebook.com/roblox/","https://twitter.com/roblox","https://www.linkedin.com/company/147977","https://www.instagram.com/roblox/","https://www.youtube.com/user/roblox","https://www.twitch.tv/roblox"]}
+</script>
+
+<meta ng-csp="no-unsafe-eval">
+
+
+<meta name="locale-data" data-language-code="pt_br" data-language-name="Português (Brasil)" data-url-locale="pt" data-override-language-header="true">
+<meta name="device-meta" data-device-type="computer" data-is-in-app="false" data-is-desktop="true" data-is-phone="false" data-is-tablet="false" data-is-console="false" data-is-android-app="false" data-is-ios-app="false" data-is-uwp-app="false" data-is-xbox-app="false" data-is-amazon-app="false" data-is-win32-app="false" data-is-studio="false" data-is-game-client-browser="false" data-is-ios-device="false" data-is-android-device="false" data-is-universal-app="false" data-app-type="unknown" data-is-chrome-os="false" data-is-pcgdk-app="false" data-is-samsung-galaxy-store-app="false">
+<meta name="environment-meta" data-domain="roblox.com" data-is-testing-site="false">
+
+<meta id="roblox-display-names" data-enabled="true">
+
+<meta name="hardware-backed-authentication-data" data-is-secure-authentication-intent-enabled="true" data-is-bound-auth-token-enabled="true" data-bound-auth-token-whitelist="{" whitelist":[{"apisite":"auth.roblox.com","samplerate":"100"},{"apisite":"accountsettings.roblox.com","samplerate":"100"},{"apisite":"inventory.roblox.com","samplerate":"100"},{"apisite":"accountinformation.roblox.com","samplerate":"100"},="" {"apisite":"billing.roblox.com","samplerate":"100"},="" {"apisite":"premiumfeatures.roblox.com","samplerate":"100"},="" {"apisite":"trades.roblox.com","samplerate":"100"},="" {"apisite":"groups.roblox.com","samplerate":"100"},="" {"apisite":"adconfiguration.roblox.com","samplerate":"100"},="" {"apisite":"ads.roblox.com","samplerate":"100"},="" {"apisite":"assetdelivery.roblox.com","samplerate":"100"},="" {"apisite":"avatar.roblox.com","samplerate":"100"},="" {"apisite":"badges.roblox.com","samplerate":"100"},="" {"apisite":"catalog.roblox.com","samplerate":"100"},="" {"apisite":"chat.roblox.com","samplerate":"100"},="" {"apisite":"chatmoderation.roblox.com","samplerate":"100"},="" {"apisite":"clientsettings.roblox.com","samplerate":"100"},="" {"apisite":"contacts.roblox.com","samplerate":"100"},="" {"apisite":"contentstore.roblox.com","samplerate":"100"},="" {"apisite":"develop.roblox.com","samplerate":"100"},="" {"apisite":"economy.roblox.com","samplerate":"100"},="" {"apisite":"engagementpayouts.roblox.com","samplerate":"100"},="" {"apisite":"followings.roblox.com","samplerate":"100"},="" {"apisite":"friends.roblox.com","samplerate":"100"},="" {"apisite":"gameinternationalization.roblox.com","samplerate":"100"},="" {"apisite":"gamejoin.roblox.com","samplerate":"100"},="" {"apisite":"gamepersistence.roblox.com","samplerate":"100"},="" {"apisite":"games.roblox.com","samplerate":"100"},="" {"apisite":"groupsmoderation.roblox.com","samplerate":"100"},{"apisite":"itemconfiguration.roblox.com","samplerate":"100"},="" {"apisite":"locale.roblox.com","samplerate":"100"},="" {"apisite":"localizationtables.roblox.com","samplerate":"100"},="" {"apisite":"metrics.roblox.com","samplerate":"100"},="" {"apisite":"moderation.roblox.com","samplerate":"100"},="" {"apisite":"notifications.roblox.com","samplerate":"100"},="" {"apisite":"points.roblox.com","samplerate":"100"},="" {"apisite":"presence.roblox.com","samplerate":"100"},="" {"apisite":"publish.roblox.com","samplerate":"100"},="" {"apisite":"privatemessages.roblox.com","samplerate":"100"},="" {"apisite":"thumbnailsresizer.roblox.com","samplerate":"100"},="" {"apisite":"thumbnails.roblox.com","samplerate":"100"},="" {"apisite":"translationroles.roblox.com","samplerate":"100"},="" {"apisite":"translations.roblox.com","samplerate":"100"},="" {"apisite":"twostepverification.roblox.com","samplerate":"100"},="" {"apisite":"usermoderation.roblox.com","samplerate":"100"},="" {"apisite":"users.roblox.com","samplerate":"100"},="" {"apisite":"voice.roblox.com","samplerate":"100"},="" {"apisite":"realtimenotifications.roblox.com","samplerate":"100"},="" {"apisite":"jquery","samplerate":"1000000"}]}"="" data-bound-auth-token-exemptlist="{" exemptlist":[]}"="" data-hba-indexed-db-name="hbaDB" data-hba-indexed-db-obj-store-name="hbaObjectStore" data-hba-indexed-db-key-name="hba_keys" data-hba-indexed-db-version="1" data-bat-event-sample-rate="500">
+<meta name="account-switching-data" data-is-account-switching-enabled="true">
+
+
+<meta name="passkey-data" data-is-passkey-login-enabled="true">
+<meta name="passkey-data-android" data-is-passkey-login-enabled-android="true">
+
+<meta name="page-meta" data-internal-page-name="PremiumRobux">
+<meta name="page-retry-header-enabled" data-retry-attempt-header-enabled="True">
+
+<script type="text/javascript">
+    var Roblox = Roblox || {};
+
+    Roblox.BundleVerifierConstants = {
+        isMetricsApiEnabled: true,
+        eventStreamUrl: "//ecsv2.roblox.com/pe?t=diagnostic",
+        deviceType: "Computer",
+        cdnLoggingEnabled: JSON.parse("true")
+    };
+</script>        <script src="js/bundleVerifier.js" type="text/javascript"></script>
+    
+<link href="images/e854eb7b2951ac03edba9a2681032bba.ico" rel="icon">
+
+
+
+<link rel="stylesheet" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-bundlename="FoundationCss" data-bundle-source="Main" href="css/bc6c479bd8ed8c94c8c16d5431728ac35cc8a90272c190a4048742055bb1e88d-FoundationCss.css">
+<link rel="stylesheet" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-bundlename="ReactStyleGuide" data-bundle-source="Main" href="css/cfd5a413ec221b8b28b5fb9ba4204c0b77b5548e78a608e3da01c928e7117a24-ReactStyleGuide.css">
+<link rel="stylesheet" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-bundlename="StyleGuide" data-bundle-source="Main" href="css/91916339a0d1695e194977e5770a69e5793455887fc79df2e847290247c6e504-StyleGuide.css">
+<link rel="stylesheet" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-bundlename="Builder" data-bundle-source="Main" href="css/ef552f4ac70dd3209c70b94a377f66e3828905b9672bb67c661122403a6d15b7-Builder.css">
+<link rel="stylesheet" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-bundlename="Thumbnails" data-bundle-source="Main" href="css/d7d4183c8033d692e0ca8ad5222b943fe27879f9a771c9bd98165ccc4e270d7b-Thumbnails.css">
+<link rel="stylesheet" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-bundlename="CaptchaCore" data-bundle-source="Main" href="css/b8f8f15a57a66e73469ae72eea7d8905346afa78b9f2397627cd099f7dcc779a.css">
+<link rel="stylesheet" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-bundlename="EmailVerifyCodeModal" data-bundle-source="Main" href="css/66b2fd496e668938e3b0e2d9a0c12f9f88c3a1a4974608f69059d8061fc0141f.css">
+<link rel="stylesheet" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-bundlename="Challenge" data-bundle-source="Main" href="css/f861e92fec164f501fe3fb46c17fcb160a562e82d00c319892a85a883f59d860-Challenge.css">
+<link rel="stylesheet" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-bundlename="VerificationUpsell" data-bundle-source="Main" href="css/f77e16b9fa5823882aaa0cdabade9706b9ba2b7e050d23d2831da138a58e5f7f.css">
+<link rel="stylesheet" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-bundlename="RobloxBadges" data-bundle-source="Main" href="css/b2cff71de0c286e8f85b1a26a8b87a8cd7f77422c592849ad5114ac5d929c575.css">
+<link rel="stylesheet" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-bundlename="AccountSwitcher" data-bundle-source="Main" href="css/f445adcf97b52ec04cf83b22e1360cf2a84202495440b92d8823d4184b61e494-AccountSwitcher.css">
+<link rel="stylesheet" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-bundlename="PriceTag" data-bundle-source="Main" href="css/9bfc48ea40a698035ea8cbe3d3e94bd06d3aac48969bedceb6d8ba5ff17ff84d.css">
+<link rel="stylesheet" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-bundlename="SearchLandingPage" data-bundle-source="Main" href="css/bf50ce56bc137c0faa936f661427d0ec07bddacc9b9f668b948a857789c6ef9f-SearchLandingPage.css">
+<link rel="stylesheet" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-bundlename="Navigation" data-bundle-source="Main" href="css/19ae6d0faa8112c20aed1d98dda027901bb1503cedf437634346296a571ac1a2-Navigation.css">
+<link rel="stylesheet" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-bundlename="CookieBannerV3" data-bundle-source="Main" href="css/7e348738266e9ea2bae9314a2d26b33618c6f4cf3c527b11023620d973c6e7fc.css">
+<link rel="stylesheet" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-bundlename="Footer" data-bundle-source="Main" href="css/9614df97076ece81a878442b453b2614a3c683cb83cde0b50a71ad6ac65051b8-Footer.css">
+
+    <link rel="canonical" href="https://www.roblox.com/pt/upgrades/robux">
+    
+
+    <link rel="alternate" href="https://www.roblox.com/upgrades/robux" hreflang="x-default">
+    <link rel="alternate" href="https://www.roblox.com/upgrades/robux" hreflang="en">
+    <link rel="alternate" href="https://www.roblox.com/de/upgrades/robux" hreflang="de">
+    <link rel="alternate" href="https://www.roblox.com/es/upgrades/robux" hreflang="es">
+    <link rel="alternate" href="https://www.roblox.com/fr/upgrades/robux" hreflang="fr">
+    <link rel="alternate" href="https://www.roblox.com/id/upgrades/robux" hreflang="id">
+    <link rel="alternate" href="https://www.roblox.com/it/upgrades/robux" hreflang="it">
+    <link rel="alternate" href="https://www.roblox.com/ja/upgrades/robux" hreflang="ja">
+    <link rel="alternate" href="https://www.roblox.com/ko/upgrades/robux" hreflang="ko">
+    <link rel="alternate" href="https://www.roblox.com/pl/upgrades/robux" hreflang="pl">
+    <link rel="alternate" href="https://www.roblox.com/pt/upgrades/robux" hreflang="pt">
+    <link rel="alternate" href="https://www.roblox.com/th/upgrades/robux" hreflang="th">
+    <link rel="alternate" href="https://www.roblox.com/tr/upgrades/robux" hreflang="tr">
+    <link rel="alternate" href="https://www.roblox.com/vi/upgrades/robux" hreflang="vi">
+    <link rel="alternate" href="https://www.roblox.com/ar/upgrades/robux" hreflang="ar">
+
+    
+<link onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" rel="stylesheet" href="https://static.rbxcdn.com/css/leanbase___80400f5d6146e08bcf1e66a17ee0554e_m.css/fetch">
+
+
+    
+
+<link rel="stylesheet" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-bundlename="AccessManagementUpsellV2" data-bundle-source="Main" href="css/f57ee051f13e54a366404a2df3512eb4b6d125a3c7c7c9c6b59482c0a8b2bed0-AccessManagementUpsellV2.css">
+<link rel="stylesheet" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-bundlename="PremiumDisclosures" data-bundle-source="Main" href="css/69059229ad91e12f5d900346724308712f2610faa712db13376a4ae76404bbd9.css">
+<link rel="stylesheet" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-bundlename="RobuxUpsellReactPage" data-bundle-source="Main" href="css/fa2c035c136a02ffea0b37639bbb45d17c564ffffc463f48a7fb7ba33d7a6e80-RobuxUpsellReactPage.css">
+<link rel="stylesheet" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-bundlename="Robux" data-bundle-source="Main" href="css/fc892dbcdb22f0ce318838629aa56deef3355dfa1f5be32a682dc622289024f0.css">
+
+    <link rel="stylesheet" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-bundlename="RobuxIcon" data-bundle-source="Main" href="css/7dfc7837b5da6850e13413c630b37da7e88aeb610ca2c7d4e8b71b02cbdc6ba6.css">
+    <link rel="stylesheet" href="css/pricing.css">
+
+
+    <link rel="stylesheet" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-bundlename="ItemPurchaseUpsell" data-bundle-source="Main" href="css/3c4bd9b17b9020d9ebc87d4542a68a949a9de6150a55a92f0e65514520ee777e.css">
+<link rel="stylesheet" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-bundlename="ItemPurchase" data-bundle-source="Main" href="css/89d6f51fda82f2bfc6dccb9a9a5691f0f02dfb6dc34f0ce71f02055b5998fd65-ItemPurchase.css">
+<link rel="stylesheet" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-bundlename="IdVerification" data-bundle-source="Main" href="css/3bca47a98d58fdf98a7063c4f3b390671e5326ed559813887f3945876c997da6.css">
+<link rel="stylesheet" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-bundlename="AccessManagementUpsell" data-bundle-source="Main" href="css/d45e200658a1343116bbf4a88c367d093758085e7d001918d641c85b2143468f.css">
+<link rel="stylesheet" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-bundlename="GameLaunch" data-bundle-source="Main" href="css/ee9ddc778b03c1c159c5bb42129c8f9e43bc1d0682e62553f08183ccda575646-GameLaunch.css">
+
+
+    
+
+
+
+
+<link rel="stylesheet" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-bundlename="UserAgreementsChecker" data-bundle-source="Main" href="css/d5a3728b78be729b693aadf79a1f45f0fa49c15fe863a0d7dd631b75f9e82207.css">
+
+
+
+    <script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="EnvironmentUrls" data-bundle-source="Main" src="js/9bc4b17f1f2bafccec81a464524f3932280b78644b1b3f9a9120c53b3a5463ba-EnvironmentUrls.js"></script>
+
+
+
+<script type="text/javascript">
+    var Roblox = Roblox || {};
+    Roblox.GaEventSettings = {
+        gaDFPPreRollEnabled: "false" === "true",
+        gaLaunchAttemptAndLaunchSuccessEnabled: "false" === "true",
+        gaPerformanceEventEnabled: "false" === "true"
+    };
+</script>
+
+
+    <script onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="headerinit" type="text/javascript" src="js/a3fe79f1bfdd96b7f0ad20eab2de7a05.js"></script>
+
+    <script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="Polyfill" data-bundle-source="Main" src="js/5c8a2ba3737908f693394045e81ebd71c77cde6f87550ea51f7833e8c98200ae.js"></script>
+
+
+    <script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="XsrfProtection" data-bundle-source="Main" src="js/2f0fd0c2760ff1898187af6df3b764f4b08f77a315d0a33654f105f61b0ea6d0.js"></script>
+
+
+    <script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="HeaderScripts" data-bundle-source="Main" src="js/550770736b9bc9ea1af289d3d412ece690ced7125fc53981cdf5b0ada0b7f345-HeaderScripts.js"></script>
+
+
+<meta name="roblox-tracer-meta-data" data-access-token="" data-service-name="Web" data-tracer-enabled="false" data-api-sites-request-allow-list="friends.roblox.com,chat.roblox.com,thumbnails.roblox.com,games.roblox.com,gameinternationalization.roblox.com,localizationtables.roblox.com" data-sample-rate="0" data-is-instrument-page-performance-enabled="false"><script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="RobloxTracer" data-bundle-source="Main" src="js/f85ce090699c1c3962762b8a2f8b252f0f2a7d0424c146f41d6c5abbf0147a57.js"></script>
+
+    
+
+
+
+<script>
+    //Set if it browser's do not track flag is enabled
+    var Roblox = Roblox || {};
+    (function() {
+        var dnt = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
+        if (typeof window.external !== "undefined" &&
+            typeof window.external.msTrackingProtectionEnabled !== "undefined") {
+            dnt = dnt || window.external.msTrackingProtectionEnabled();
+        }
+        Roblox.browserDoNotTrack = dnt == "1" || dnt == "yes" || dnt === true;
+    })();
+</script>
+
+
+            <script type="text/javascript">
+            if (Roblox && Roblox.EventStream) {
+                Roblox.EventStream.Init("//ecsv2.roblox.com/www/e.png",
+                    "//ecsv2.roblox.com/www/e.png",
+                    "//ecsv2.roblox.com/pe?t=studio",
+                    "//ecsv2.roblox.com/pe?t=diagnostic");
+            }
+        </script>
+
+
+
+<script type="text/javascript">
+    if (Roblox && Roblox.PageHeartbeatEvent) {
+        Roblox.PageHeartbeatEvent.Init([2,8,20,60]);
+    }
+</script>
+    <script>
+    Roblox = Roblox || {};
+    Roblox.AbuseReportPVMeta = {
+        desktopEnabled: false,
+        phoneEnabled: false,
+        inAppEnabled: false
+    };
+</script>
+
+
+<meta name="thumbnail-meta-data" data-is-webapp-cache-enabled="False" data-webapp-cache-expirations-timespan="00:01:00" data-request-min-cooldown="1000" data-request-max-cooldown="30000" data-request-max-retry-attempts="4" data-request-batch-size="100" data-thumbnail-metrics-sample-size="20" data-concurrent-thumbnail-request-count="4">
+                          
+
+</head>
+<body id="rbx-body" dir="ltr" class="rbx-body   light-theme builder-font " data-performance-relative-value="0.005" data-internal-page-name="PremiumRobux" data-send-event-percentage="0">
+    <script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="Theme" data-bundle-source="Main" src="js/efe2904fed755a0337bf98072cc144b9c2e1af66b0db357f3570a08f3aa099dc-Theme.js"></script>
+
+
+    
+    <meta name="csrf-token" data-token="FGz9YRUPHYdg">
+
+    
+    <script src="js/hsts.js" type="text/javascript" id="hsts" async=""></script>
+
+    <script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="Linkify" data-bundle-source="Main" src="js/1d87d1231072878a0f6164e84b8cfa6f90a1b31b18ba5d8f410b947d4b029fe8.js"></script>
+
+
+<div id="image-retry-data" data-image-retry-max-times="30" data-image-retry-timer="500" data-ga-logging-percent="10">
+</div><div id="http-retry-data" data-http-retry-max-timeout="0" data-http-retry-base-timeout="0" data-http-retry-max-times="1">
+</div>    
+
+
+<div id="wrap" class="wrap no-gutter-ads logged-out">
+
+
+<div id="navigation-container" class="builder-font ixp-marketplace-rename-treatment" data-number-of-autocomplete-suggestions="7" data-is-redirect-library-to-creator-marketplace-enabled="True" data-platform-event-left-nav-entry-start-time="10/23/2025 16:00:00" data-platform-event-left-nav-entry-end-time="11/03/2025 17:00:00" data-platform-event-left-nav-url="https://www.roblox.com/spotlight/halloween-spotlight">
+    <div id="header" class="navbar-fixed-top rbx-header" role="navigation"> <div class="container-fluid"> <div class="rbx-navbar-header"> <div id="header-menu-icon" class="rbx-nav-collapse"> <button type="button" class="btn-navigation-nav-menu-md menu-button"> <span class="icon-nav-menu"></span> </button> </div> <div class="navbar-header"> <a id="nav-logo-link" class="navbar-brand" href="/home"> <span class="icon-logo"></span><span class="icon-logo-r"></span> </a> </div> </div> <ul class="nav rbx-navbar hidden-xs hidden-sm col-md-5 col-lg-4"> <li> <a id="nav-charts-md-link" class="font-header-2 nav-menu-title text-header" href="/charts">Destaques</a> </li> <li> <a id="nav-marketplace-md-link" class="font-header-2 nav-menu-title text-header" href="/catalog">Mercado</a> </li> <li> <a id="header-develop-md-link" class="font-header-2 nav-menu-title text-header" href="/develop">Criar</a> </li> <li id="navigation-robux-container"></li> </ul> <ul class="nav rbx-navbar hidden-md hidden-lg col-xs-12"> <li> <a id="nav-charts-sm-link" class="font-header-2 nav-menu-title text-header" href="/charts">Destaques</a> </li> <li> <a id="nav-marketplace-sm-link" class="font-header-2 nav-menu-title text-header" href="/catalog">Mercado</a> </li> <li> <a id="header-develop-sm-link" class="font-header-2 nav-menu-title text-header" href="/develop">Criar</a> </li> <li id="navigation-robux-mobile-container"></li> </ul> <div id="right-navigation-header"></div> </div> </div> <div id="left-navigation-container"></div> <div id="verificationUpsell-container"> <div verificationupsell-container=""></div> </div> <div id="phoneVerificationUpsell-container"> <div phoneverificationupsell-container=""></div> </div> <div id="contactMethodPrompt-container"> <div contactmethodprompt-container=""></div> </div> <div id="navigation-account-switcher-container"> <div navigation-account-switcher-container=""></div> </div> 
+
+</div>
+    <main class="container-main content-no-ads 
+                
+                
+                
+                
+                " id="container-main" tabindex="-1">
+            <script type="text/javascript">
+                if (top.location != self.location) {
+                    top.location = self.location.href;
+                }
+            </script>
+            <div class="alert-container">
+                <noscript>
+                    <div>
+                        <div class="alert-info" role="alert">Please enable Javascript to use all the features on this site.
+                        </div>
+                    </div>
+                </noscript>
+
+                
+
+
+                    <div class="alert-cookie-notice" data-cookie-notice-timeout="20000">
+                        Roblox usa cookies para oferecer a você a melhor experiência possível. Para obter mais informações, incluindo informações sobre como revogar seu consentimento e como gerenciar o uso de cookies na Roblox, não hesite em consultar nossa <a href="https://www.roblox.com/pt/info/privacy?locale=pt_br">Política de Privacidade e Cookies</a>.
+                        <span class="icon-close cookie-law-notice-dismiss"></span>
+                    </div>
+            </div>
+
+        <div class="content" id="content">
+            
+
+            <div class="pricing-section">
+                <div class="pricing-header">
+                    <h1 class="pricing-title">Aproveite até 25% a mais de Robux</h1>
+                    <p class="pricing-subtitle">Receba mais Robux no computador, web, com cartões-presente e em plataformas selecionadas</p>
+                </div>
+
+                <div class="pricing-table-card">
+                    <table class="pricing-table">
+                        <thead>
+                            <tr>
+                                <th>Preço</th>
+                                <th>Outras plataformas ℹ️</th>
+                                <th>Computador, web e cartões presente ℹ️</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Row 1 -->
+                            <tr>
+                                <td class="price-text">R$ 1.179,90</td>
+                                <td>
+                                    <div class="robux-val-container">
+                                        <img src="images/60bedb6518a319544c9445c519ba8d0e-robux_130x130.svg" class="robux-icon">
+                                        <span class="old-amount">22.500</span>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="buy-btn-container">
+                                        <button class="buy-btn">
+                                            <img src="images/60bedb6518a319544c9445c519ba8d0e-robux_130x130.svg" class="robux-icon"> 24.000
+                                        </button>
+                                        <span class="bonus-badge">1.500 a mais</span>
+                                    </div>
+                                </td>
+                            </tr>
+                            <!-- Row 2 -->
+                            <tr>
+                                <td class="price-text">R$ 300,00</td>
+                                <td>
+                                    <div class="robux-val-container">
+                                        <img src="images/60bedb6518a319544c9445c519ba8d0e-robux_130x130.svg" class="robux-icon">
+                                        <span class="old-amount">10.000</span>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="buy-btn-container">
+                                        <button class="buy-btn">
+                                            <img src="images/60bedb6518a319544c9445c519ba8d0e-robux_130x130.svg" class="robux-icon"> 11.000
+                                        </button>
+                                        <span class="bonus-badge">1.000 a mais</span>
+                                    </div>
+                                </td>
+                            </tr>
+                            <!-- Row 3 -->
+                            <tr>
+                                <td class="price-text">R$ 210,85</td>
+                                <td>
+                                    <div class="robux-val-container">
+                                        <img src="images/60bedb6518a319544c9445c519ba8d0e-robux_130x130.svg" class="robux-icon">
+                                        <span class="old-amount">4.500</span>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="buy-btn-container">
+                                        <button class="buy-btn">
+                                            <img src="images/60bedb6518a319544c9445c519ba8d0e-robux_130x130.svg" class="robux-icon"> 5.250
+                                        </button>
+                                        <span class="bonus-badge">750 a mais</span>
+                                    </div>
+                                </td>
+                            </tr>
+                            <!-- Row 4 -->
+                            <tr>
+                                <td class="price-text">R$ 108,80</td>
+                                <td>
+                                    <div class="robux-val-container">
+                                        <img src="images/60bedb6518a319544c9445c519ba8d0e-robux_130x130.svg" class="robux-icon">
+                                        <span class="old-amount">1.700</span>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="buy-btn-container">
+                                        <button class="buy-btn">
+                                            <img src="images/60bedb6518a319544c9445c519ba8d0e-robux_130x130.svg" class="robux-icon"> 2.000
+                                        </button>
+                                        <span class="bonus-badge">300 a mais</span>
+                                    </div>
+                                </td>
+                            </tr>
+                            <!-- Row 5 -->
+                            <tr>
+                                <td class="price-text">R$ 30,99</td>
+                                <td>
+                                    <div class="robux-val-container">
+                                        <img src="images/60bedb6518a319544c9445c519ba8d0e-robux_130x130.svg" class="robux-icon">
+                                        <span class="old-amount">800</span>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="buy-btn-container">
+                                        <button class="buy-btn">
+                                            <img src="images/60bedb6518a319544c9445c519ba8d0e-robux_130x130.svg" class="robux-icon"> 1.000
+                                        </button>
+                                        <span class="bonus-badge">200 a mais</span>
+                                    </div>
+                                </td>
+                            </tr>
+                            <!-- Row 6 -->
+                            <tr>
+                                <td class="price-text">R$ 10,00</td>
+                                <td>
+                                    <div class="robux-val-container">
+                                        <img src="images/60bedb6518a319544c9445c519ba8d0e-robux_130x130.svg" class="robux-icon">
+                                        <span class="old-amount">400</span>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="buy-btn-container">
+                                        <button class="buy-btn">
+                                            <img src="images/60bedb6518a319544c9445c519ba8d0e-robux_130x130.svg" class="robux-icon"> 500
+                                        </button>
+                                        <span class="bonus-badge">100 a mais</span>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+    </main><!--Bootstrap Footer React Component -->
+
+<footer class="container-footer" id="footer-container" data-is-giftcards-footer-enabled="True">
+</footer></div>
+    <div id="user-agreements-checker-container"></div>
+    <div id="access-management-upsell-container"></div>
+    <div id="global-privacy-control-checker-container"></div>
+    <div id="cookie-banner-wrapper" class="cookie-banner-wrapper"></div>
+
+<div id="PlaceLauncherStatusPanel" style="display:none" data-is-duar-auto-opt-in-enabled="true" data-is-duar-opt-out-disabled="true" data-os-name="Windows" data-protocol-roblox-locale="en_us" data-protocol-game-locale="en_us" data-protocol-channel-name="LIVE" data-protocol-studio-channel-name="LIVE" data-protocol-player-channel-name="LIVE">
+</div>
+<iframe id="downloadInstallerIFrame" name="downloadInstallerIFrame" style="visibility:hidden;height:0;width:1px;position:absolute"></iframe>
+
+<script onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="eventtracker" type="text/javascript" src="js/098e80c8e9f4dad5295663f4a79f9a64.js"></script>
+
+<div id="modal-confirmation" class="modal-confirmation" data-modal-type="confirmation">
+    <div id="modal-dialog" class="modal-dialog" role="dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal">
+                    <span aria-hidden="true"><span class="icon-close"></span></span><span class="sr-only">Close</span>
+                </button>
+                <h5 class="modal-title"></h5>
+            </div>
+
+            <div class="modal-body">
+                <div class="modal-top-body">
+                    <div class="modal-message"></div>
+                    <div class="modal-image-container roblox-item-image" data-image-size="medium" data-no-overlays="" data-no-click="">
+                        <img class="modal-thumb" alt="generic image">
+                    </div>
+                    <div class="modal-checkbox checkbox">
+                        <input id="modal-checkbox-input" type="checkbox">
+                        <label for="modal-checkbox-input"></label>
+                    </div>
+                </div>
+                <div class="modal-btns">
+                    <a href="" id="confirm-btn"><span></span></a>
+                    <a href="" id="decline-btn"><span></span></a>
+                </div>
+                <div class="loading modal-processing">
+                    <img class="loading-default" src="images/4bed93c91f909002b1f17f05c0ce13d1.gif" alt="Processing...">
+                </div>
+            </div>
+            <div class="modal-footer text-footer">
+
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+    <script type="text/javascript">
+        $(function () {
+            Roblox.CookieUpgrader.domain = 'roblox.com';
+            Roblox.CookieUpgrader.upgrade("GuestData", { expires: Roblox.CookieUpgrader.thirtyYearsFromNow });
+
+                    Roblox.CookieUpgrader.upgrade("RBXSessionTracker", { expires: Roblox.CookieUpgrader.fourHoursFromNow });
+                
+                    Roblox.CookieUpgrader.upgrade("RBXEventTrackerV2", {expires: Roblox.CookieUpgrader.thirtyYearsFromNow});
+                        });
+    </script>
+
+
+
+
+    <script onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="intl-polyfill" type="text/javascript" src="js/4bae454bf5dab3028073fea1e91b6f19.js"></script>
+
+
+    <script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="InternationalCore" data-bundle-source="Main" src="js/730a5206adda5785166891801b1e0f9ae622a95558b260a144db60278b243f5f.js"></script>
+
+    <script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="TranslationResources" data-bundle-source="Main" src="js/4d2c3582a51f181b1d85fcc080513179bebd9bbde79534e1803bb0bf69132445-TranslationResources.js"></script>
+
+
+    <script onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="leanbase" type="text/javascript" src="js/aaa62192ee9719f7bcd9b94946a578c3.js"></script>
+
+
+    <script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="CrossTabCommunication" data-bundle-source="Main" src="js/bfb3e7a7efed2f8ba4d12dc9fdb70dce1ff97ee13e988833a8638cf3ed8fd7f8.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="CoreUtilities" data-bundle-source="Main" src="js/0eff3f0f1cf697f41279f298df58cc9c047532cec5c3b0035d8236c5386eb8ac-CoreUtilities.js"></script>
+
+    <script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="CoreRobloxUtilities" data-bundle-source="Main" src="js/41bd9f2b3a9485661a0c9637526141c355311899d473b7a4ad2cca837f5e47f0.js"></script>
+
+
+    <script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="React" data-bundle-source="Main" src="js/c27f57f4a397dabc2fe3b74fec93c2401913bdf49373f9339c00b6f18b32d2ac.js"></script>
+
+    <script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="WebBlox" data-bundle-source="Main" src="js/63b59480fef503ff6648900d1051bae7531757a38ce24f77587552fca279d16c.js"></script>
+
+    <script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="ReactUtilities" data-bundle-source="Main" src="js/95f8bb82135ec3f4173f3194002ad0d239b3384622912fa4a7e93e506c0ab6e1-ReactUtilities.js"></script>
+
+    <script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="ReactStyleGuide" data-bundle-source="Main" src="js/5b2f2f6442447efaf65971ce280a154b5c278d234751fac0d4a3ae65deedd30c-ReactStyleGuide.js"></script>
+
+
+
+<meta name="sentry-meta" data-env-name="production" data-dsn="https://24df60727c94bd0aa14ab1269d104a21@o293668.ingest.us.sentry.io/4509158985826304" data-sample-rate="0.001"><script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="Sentry" data-bundle-source="Main" src="js/df90a78bd828a1331a869fdc0a33217541aef3266488faa375520cd0c5a13d69-Sentry.js"></script>
+
+    <script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="ConfigureWebApps" data-bundle-source="Main" src="js/f237746d0aea12de9860040043f8d9bee7dab0baf4a87bb6fc87de6d160c4000.js"></script>
+
+
+    <script onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="angular" type="text/javascript" src="js/3756ad214dde52cb58a1300177547475.js"></script>
+
+    <script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="AngularJsUtilities" data-bundle-source="Main" src="js/7186c09cc12cb47a4b6c2ee1fc627e4980305f0fb38e08f59151a1d07e622587.js"></script>
+
+    <script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="InternationalAngularJs" data-bundle-source="Main" src="js/47aa20a4d7ec095fabb9db116c99c5c798b2fa37161a5f59a340cb352279596f.js"></script>
+
+    <script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="Thumbnails" data-bundle-source="Main" src="js/699733c92c2fba2e29883bd6080855e5d583b016eb27800ad49e7ce19f5a0980-Thumbnails.js"></script>
+
+
+
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="PresenceStatus" data-bundle-source="Main" src="js/932cd731257164fc9eba426e6b3c5c8d08469faafc68ceb51f979f331807631d-PresenceStatus.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Common.Presence" data-bundle-source="Unknown" src="js/d9b4f8626ba6e9c4a9b6f84527e222dbb214a0e61e1e43adcc8d71082413d667.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Common.Presence" data-bundle-source="Unknown" src="js/713170a7075d9fb4034eedf9656ad1193091513e170f6bca1ab52db7a7c350fa.js"></script>
+
+
+<div id="presence-registration-bootstrap-data" data-is-enabled="False" data-interval="15000"></div>
+
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="PresenceRegistration" data-bundle-source="Main" src="js/215fe9b0fe92491f665645f65f57db6668d716af72e02465db259b715f061118.js"></script>
+
+    <div ng-modules="baseTemplateApp">
+        <!-- Template bundle: base -->
+<script type="text/javascript">
+"use strict"; angular.module("baseTemplateApp", []).run(['$templateCache', function($templateCache) { 
+
+ }]);
+</script>
+
+    </div>
+
+    <div ng-modules="pageTemplateApp">
+        <!-- Template bundle: page -->
+<script type="text/javascript">
+"use strict"; angular.module("pageTemplateApp", []).run(['$templateCache', function($templateCache) { 
+
+ }]);
+</script>
+
+    </div>
+
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="RealTime" data-bundle-source="Main" src="js/7f7bbe808bc336e4ba6d88f4cd093960d2dda18a5d3db2acdc265ce180f1806a-RealTime.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="CaptchaCore" data-bundle-source="Main" src="js/1e979a52d80126c2447674c17604baf65f73183fd44df1e6cd862feb441bdcc5.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="EmailVerifyCodeModal" data-bundle-source="Main" src="js/1c8bc37109fd84f255ebad8b6f2edbbc9f0d2b97ef180131d9856ab1852b48c0.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Authentication.OneTimePasscode" data-bundle-source="Unknown" src="js/88473ecf3ba8b83a0e93d0e767bd306e517f609c58a40608d213d34f480d10da.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Authentication.OneTimePasscode" data-bundle-source="Unknown" src="js/50be1f0c37e48a67efba9f0cdeb592401eda652e82b66a4aa0750be8184cc428.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Authentication.Login" data-bundle-source="Unknown" src="js/f8670717c78bb0770dae9579da676ced91f869c42c52cbe34130424332b0179d.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Authentication.Login" data-bundle-source="Unknown" src="js/522c30ee1d396f4b4cf509d87669f3b56ed2ab697022032d01fdad5e5db65eb1.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="Challenge" data-bundle-source="Main" src="js/2f8eeb7218cabf01fe2aa1c63ae2243f4a4fcb2078f391c7cb20be7f1ad5a026-Challenge.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.EmailVerificationChallenge" data-bundle-source="Unknown" src="js/3a08fa760f713b9a813fd3dd9a287c4a884d420ba55569d691abb51f5d0607ef.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.EmailVerificationChallenge" data-bundle-source="Unknown" src="js/fb2486d6bb6eb130b645cd0c73d6aa1ac17fc1474659936abeec87575063c52d.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.PhoneVerificationChallenge" data-bundle-source="Unknown" src="js/06ad3970b5febcc0e936dea943d90d2adbdf81d11b2faa29dedefd95ec3ff899.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.PhoneVerificationChallenge" data-bundle-source="Unknown" src="js/dea5c6984790c09c6aacf9e31fbd34d71021c062ecb07b7b4bc327bd1a7031aa.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.SecurityQuestions" data-bundle-source="Unknown" src="js/b8c1a90be40d3d311cc3d86a76918faeafb0e36c63a60a09c1098b82e1462f52.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.SecurityQuestions" data-bundle-source="Unknown" src="js/7730fff4e1477239840256961802be137c8d5ce6723b0889ac525bfe58a74003.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.DeviceIntegrityChallenge" data-bundle-source="Unknown" src="js/fe3b45517c518cda98809c915b1ae9575ea97ccff4c05be8e68933e70b15751d.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.DeviceIntegrityChallenge" data-bundle-source="Unknown" src="js/493bc738dad047d240866c86eaf3b8a85383f81dec9bf5c3d3cf3e17bce052e5.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.RostileChallenge" data-bundle-source="Unknown" src="js/ed49522fd0b1b617240fb3c3cffc90e86c867ddadfb863283393143e84cc2933.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.RostileChallenge" data-bundle-source="Unknown" src="js/cdb7121274c47696b7875d463aed9ebc8c326e666ab3f5dfabec9bea873c3171.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.Denied" data-bundle-source="Unknown" src="js/e4a001d088ce85b94b15ae83b0b0415de87a5cb0673b0afec2cd9e28460b40a5.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.Denied" data-bundle-source="Unknown" src="js/590a617b8a345e6ec7ea7c9817f3c7daa1e7acb11c0d6d14bc2e2d9054d08b41.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.ForceAuthenticator" data-bundle-source="Unknown" src="js/dc2cf2e13daeb298bb874d126d8b067c2863c6a8978b4d5046e600e4b598578a.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.ForceAuthenticator" data-bundle-source="Unknown" src="js/f37b2096e26d78aaf64b063195649475c98e4267ccc2427a0aac10128a338c85.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.ForceTwoStepVerification" data-bundle-source="Unknown" src="js/d33ce74e1b98bc070ed4542a3ac39318489a693cd98ce6725624311fd83617e1.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.ForceTwoStepVerification" data-bundle-source="Unknown" src="js/6c536f2e351653ed1740ed4ef965840d38b88bd0379f0ec2b9f45c0c6e20960e.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.PrivateAccessTokenChallenge" data-bundle-source="Unknown" src="js/45dd9a6e8e3dbdfc18153719b293eff8cbfd32e05b8186a5ed3f15a95f1ecb64.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.PrivateAccessTokenChallenge" data-bundle-source="Unknown" src="js/a2ead687482159cf0d72219853ef73db330377ff23bad5feaebe158f914fd0ac.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Authentication.TwoStepVerification" data-bundle-source="Unknown" src="js/9831be37a70c3dafb250b285990568aaa00b190e8472b195e7dc51d128e3e112.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Authentication.TwoStepVerification" data-bundle-source="Unknown" src="js/26f98220b2a1faca89b789759fc26a7bf6d91f2b2d1c79921a179c3c49922109.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.Reauthentication" data-bundle-source="Unknown" src="js/541a2c06b0dcbe1e2b287c07c1cac903dfffaa0103d4dbed4c96ee990700b5d7.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.Reauthentication" data-bundle-source="Unknown" src="js/8516810789259d6ccad0c5ce6af6ef94fb856e1f70f03e176c90d06fda5760ca.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.ProofOfWorkChallenge" data-bundle-source="Unknown" src="js/2d0a39178b783d4e09a426a042a826da646b1fc91f581c3aaaf26462da283d18.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.ProofOfWorkChallenge" data-bundle-source="Unknown" src="js/e897c56ee9e4cae2393b3b745c5ee7307d97de885dd5ee0bf6b8766193ce83ae.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.BiometricChallenge" data-bundle-source="Unknown" src="js/0cfd49bffcf61a49e8b1e35b578e6976fee95ef07417c70bb139550d91b0732c.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.BiometricChallenge" data-bundle-source="Unknown" src="js/85d8754bf8f5728da6b8ebf28a58a39020070038328c196588264db733f28237.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Authentication.Captcha" data-bundle-source="Unknown" src="js/955567fcee625c9235aea26b45e9b137de9ab1340f359f7b2890c0589415137c.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Authentication.Captcha" data-bundle-source="Unknown" src="js/925f005a3f12f490398629f07657ff262e88f6e0f83994b4cb4c519757f5e78b.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.ProofOfSpaceChallenge" data-bundle-source="Unknown" src="js/5699f030466d49a7ffaa49f4780409e9f2c4fe7cc6f9801204af0271ac364da9.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.ProofOfSpaceChallenge" data-bundle-source="Unknown" src="js/15810174fb03e738158f354091597831f99ebf559d905786758f563c0dac16f1.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="VerificationUpsell" data-bundle-source="Main" src="js/40b0702cc10768dc66bca19c3669f23c17174215f5ac5f4f78d9eab4804ffa41.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.VerificationUpsell" data-bundle-source="Unknown" src="js/89b9b1eda88db774539b89b935ebbbf1e9547a7422d20c4a9aa97b3e29bab1b1.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.VerificationUpsell" data-bundle-source="Unknown" src="js/3cfa9656ac64691991d40701b80c7b37884b1312bdd1752e6ffc8abc853225b2.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.AccountSettings" data-bundle-source="Unknown" src="js/46b0a2e4b19ce41b408f54400bd1f91a1f5a6f4e4153d3c408f9abdc47dc55e7.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.AccountSettings" data-bundle-source="Unknown" src="js/076dd9228e8e0f15d4ce5cbb0c9f12e295d5ce0d0d0af9b6e89d4b1d097a5245.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="Experimentation" data-bundle-source="Main" src="js/c4b0a446b38285f3db5472340f4ef27d737c87b78348e36dc7acbcfec89d70bf.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="RobloxBadges" data-bundle-source="Main" src="js/0f91ae7a3efbb94ac1888931d53d6309fc65812b5a64b240c4861d9ab48011e1.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.ProfileBadges" data-bundle-source="Unknown" src="js/8889de1e23be3333741bd33377c89e88aeab7998ebf4ced2ea65a96d770af729.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.ProfileBadges" data-bundle-source="Unknown" src="js/5db52cbc9413368076fa6911e5297c6d691625fd5a4c7703c1b9fcad3ad0959f.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_CommonUI.Features" data-bundle-source="Unknown" src="js/dcb475c65a3937f8b1bbe94562b9a7297b5e90d94578758815259a5628bc64bf.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_CommonUI.Features" data-bundle-source="Unknown" src="js/339f6410b4d7a8bd324c29af8911192dabfdb03cdade95ec6e4cc860dadc0aa8.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="AccountSwitcher" data-bundle-source="Main" src="js/758cbadc7893425f24985e142c6269c05a6bac374561454fd3b7386d107ae8ed-AccountSwitcher.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Authentication.AccountSwitch" data-bundle-source="Unknown" src="js/facb209aca89e65daae7dbb97df15ffbb4f967e50f9062071d4644b9f34f5332.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Authentication.AccountSwitch" data-bundle-source="Unknown" src="js/34e508bd03b6ebb95f1a5a2e38ec3f0f7186ac7700d456ffc8f035863e949a90.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_CommonUI.Controls" data-bundle-source="Unknown" src="js/0256b644b2921e5839a5ddf0e4dfa98cc3d3ac5f6014e481f030f62c63a573e3.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_CommonUI.Controls" data-bundle-source="Unknown" src="js/8a33d37e15537d1fc08f900a92b19d7d29197839beb4bfd5de4d5231b464eff7.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="PriceTag" data-bundle-source="Main" src="js/cd456bb506f1b0b06a2eb645ca018d367185ca84725ec00d524e35ce431f4a8c.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="SearchLandingPage" data-bundle-source="Main" src="js/9510b27a0bafe61528323d91cdaa81fc0d9bc414de367f9bb969390895e78743-SearchLandingPage.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.Recommendations" data-bundle-source="Unknown" src="js/a35b5342ceeb69aca44f03fd05d6cf49d8c2ca296170db4e62411a64292b3219.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.Recommendations" data-bundle-source="Unknown" src="js/3f8be1eeabc3416dc24d9771382fa2c8ef5e9e536922c758048687223cc3a663.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="Navigation" data-bundle-source="Main" src="js/7456537758b61a6f5afd3730dc7f96a277cbdf21f65ae5385135ec0dda8ac7e6-Navigation.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_IAPExperience.PurchaseError" data-bundle-source="Unknown" src="js/7e52e8458e414d90ede0e395e1dceff0acac51f03e8ca8f86286219d31054b48.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_IAPExperience.PurchaseError" data-bundle-source="Unknown" src="js/ec7bbda0aae8a07adc512b465989326cb7e1433d3e1504718a4465c3499dc05e.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Purchasing.RedeemGameCard" data-bundle-source="Unknown" src="js/aa506f3d97875ca6b2b7e319b8913034addcb279535980f47dc168eced4485fb.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Purchasing.RedeemGameCard" data-bundle-source="Unknown" src="js/22aa32f47e8fce32c7eecf959875fc4e5be06989d89f41086f618e69341de7e0.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Common.AlertsAndOptions" data-bundle-source="Unknown" src="js/13448226e49582dfaa133a5dac5bc5afe7fb03774e30fea32358d5265036394d.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Common.AlertsAndOptions" data-bundle-source="Unknown" src="js/6fac7d9e4c52d1abe61e4b00c1d407fecc2bd9698de0b3a781b1f84a8af45943.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.ShopDialog" data-bundle-source="Unknown" src="js/8f2404ea3cd842c0d1ffd9bebf673b8572a2935243f7e054eef8fcc7a898f48d.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.ShopDialog" data-bundle-source="Unknown" src="js/3aa9953250d05d1ecee833cc7dca6fcb36cd467c49c2a25005b6a5addb7129fe.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.RobloxSubscription" data-bundle-source="Unknown" src="js/f043a0fcef663ec997feba5c7851b17e82ad749ba63a0739cb547fb7a8322f83.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.RobloxSubscription" data-bundle-source="Unknown" src="js/f872201f73559ce1ba4db35f8399868c2c320d626157b376e26e116696148f72.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.NotApproved" data-bundle-source="Unknown" src="js/6be05fae2b0c62bbe28b73bbb2f5ff37361a3bfc4c63f6ffd6fdf0093cdad513.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.NotApproved" data-bundle-source="Unknown" src="js/15feacb153ad2168f95f07cf41bd1ecd460e89e4d775d10f210ccdeb4e39bc94.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Authentication.LogoutModal" data-bundle-source="Unknown" src="js/cc6607ec06e2e88e3faa031ecc0deb0ce25f11674b35dd8fc9e3400e3f6e557a.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Authentication.LogoutModal" data-bundle-source="Unknown" src="js/1ee191f7bc4425c7e4d49ad4a9393fa6b936573adcb96e23965ea71910052d8b.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_CommonUI.Messages" data-bundle-source="Unknown" src="js/689e92f57ee764a513aa683f677071ebb20bf3eefbfe1cd95bd9667bfee198cf.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_CommonUI.Messages" data-bundle-source="Unknown" src="js/eb9c7f252d24b86a504e1048a89d7e03b2718523e472d96e9faed8e4d93e1da0.js"></script>
+
+    
+
+        <script>
+            $(function () {
+                Roblox.DeveloperConsoleWarning.showWarning();
+            });
+        </script>
+
+
+<script type="text/javascript">
+    $(function(){
+        function trackReturns() {
+            function dayDiff(d1, d2) {
+                return Math.floor((d1-d2)/86400000);
+            }
+            if (!localStorage) {
+                return false;
+            }
+
+            var cookieName = 'RBXReturn';
+            var cookieOptions = {expires:9001};
+            var cookieStr = localStorage.getItem(cookieName) || "";
+            var cookie = {};
+
+            try {
+                cookie = JSON.parse(cookieStr);
+            } catch (ex) {
+                // busted cookie string from old previous version of the code
+            }
+
+            try {
+                if (typeof cookie.ts === "undefined" || isNaN(new Date(cookie.ts))) {
+                    localStorage.setItem(cookieName, JSON.stringify({ ts: new Date().toDateString() }));
+                    return false;
+                }
+            } catch (ex) {
+                return false;
+            }
+
+            var daysSinceFirstVisit = dayDiff(new Date(), new Date(cookie.ts));
+            if (daysSinceFirstVisit == 1 && typeof cookie.odr === "undefined") {
+                RobloxEventManager.triggerEvent('rbx_evt_odr', {});
+                cookie.odr = 1;
+            }
+            if (daysSinceFirstVisit >= 1 && daysSinceFirstVisit <= 7 && typeof cookie.sdr === "undefined") {
+                RobloxEventManager.triggerEvent('rbx_evt_sdr', {});
+                cookie.sdr = 1;
+            }
+            try {
+                localStorage.setItem(cookieName, JSON.stringify(cookie));
+            } catch (ex) {
+                return false;
+            }
+        }
+
+        GoogleListener.init();
+
+
+
+        RobloxEventManager.initialize(true);
+        RobloxEventManager.triggerEvent('rbx_evt_pageview');
+        trackReturns();
+        
+
+        RobloxEventManager._idleInterval = 450000;
+        RobloxEventManager.registerCookieStoreEvent('rbx_evt_initial_install_start');
+        RobloxEventManager.registerCookieStoreEvent('rbx_evt_ftp');
+        RobloxEventManager.registerCookieStoreEvent('rbx_evt_initial_install_success');
+        RobloxEventManager.registerCookieStoreEvent('rbx_evt_fmp');
+        
+    });
+
+</script>
+
+    <script onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="page" type="text/javascript" src="js/d1083b21d1c3cd040a1a15867e667c79.js"></script>
+
+
+    <script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="StyleGuide" data-bundle-source="Main" src="js/e542289cda7ff67e2751c56aaaf91f44685b0b5f0345514c7fd4d35cd9a11d3d-StyleGuide.js"></script>
+
+    <script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="Builder" data-bundle-source="Main" src="js/bfc8e8849699c72898e770a6a0c44013191f0ab609e63ea6674d0a7caede568c-Builder.js"></script>
+
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="CookieBannerV3" data-bundle-source="Main" src="js/d89d8f18191398b5eb1d491787e10c4913d8704ce12c032916499071d36ac365.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="Footer" data-bundle-source="Main" src="js/6d1937b2170c00984f8af866543570de8c217c36809830572e00d9e111340e04-Footer.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.Tracking" data-bundle-source="Unknown" src="js/5418f00c73c08d3b23c21e9486aaf8de16ee77af85d668428bf542a636103a63.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.Tracking" data-bundle-source="Unknown" src="js/2f6211ec860a7fe1c8bc9a997433ddd126b7943cfe8b89a6c7dc91b9f1810c52.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.Privacy" data-bundle-source="Unknown" src="js/4b4808c04fdd9db13f74e3b183a073083e8186cb534fddd4b3972b5bed8c2802.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.Privacy" data-bundle-source="Unknown" src="js/c9bb97cdb6dd768daeab5881814fe8813612a6f89031071fc3c0a01f948d1f35.js"></script>
+
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="AccessManagementUpsellV2" data-bundle-source="Main" src="js/f555e5550e0098da9949318d572d31b8771cdb6b04c08e9f672fd85609fbe8c0-AccessManagementUpsellV2.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.IdVerification" data-bundle-source="Unknown" src="js/8b8f62c93ba1f851f40cb89cde8ed4b44cc0f892f0fde805b4243f9fb8b8f6f1.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.IdVerification" data-bundle-source="Unknown" src="js/01ebdc99b60791ddfcfe8ea1c55f4b2651749d807ffe295824153b17b72a9aff.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Amp.FAEUpsell" data-bundle-source="Unknown" src="js/8ed8a29407d3ba574ff5d2472442b510345bb6cc8fd9d1f945434c77c99387e7.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Amp.FAEUpsell" data-bundle-source="Unknown" src="js/6da5e9e0b69a8b8fd6a14ebb1de8fb75f87763029fdbf66e7f7007f12c6084d4.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Amp.Upsell" data-bundle-source="Unknown" src="js/fe538d29fd37500272075d14fe05ef6cbcbb5091b58970da83253c3a1d82f43f.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Amp.Upsell" data-bundle-source="Unknown" src="js/b50b0e621323dd41917e6f99e1b84b6b4c66e3ac43b6b0c22a7a579dece969de.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.AgeVerificationUpsell" data-bundle-source="Unknown" src="js/43c65eb03c2fddfb7aa81e4e92eb4fad0d302d328205a1c6e64d8dca3457a421.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.AgeVerificationUpsell" data-bundle-source="Unknown" src="js/3f5c1d9923dc1cc162e895ad523d6bb7e3f24a3d4afc7529f8a82d6e50a1c945.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.LegallySensitiveContent" data-bundle-source="Unknown" src="js/ea16da3781b8fee13d0338446bca4f7500cb242251a42b0da6358e27aeabddaa.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.LegallySensitiveContent" data-bundle-source="Unknown" src="js/f402cc82c6b41d2d97d1e57ca01c169b1feb96db6ada2dcd3ea896a3677adca8.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.Parents" data-bundle-source="Unknown" src="js/fa3a187d7fa238f9a636784f791018dd5a521db9de806819f1d0913d3de33419.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.Parents" data-bundle-source="Unknown" src="js/32b4e68bc4c85e1fb0d861091e528595b004c5653162a77b184ab770fd0ed45e.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="GlobalPrivacyControlChecker" data-bundle-source="Main" src="js/ef0d5bf50bd1c7c225e07156087085a29bb9b23ee09368dee2338a64fe9a7745.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="PremiumDisclosures" data-bundle-source="Main" src="js/f042358235b9d57ea3dfba8401ba1060d7ccc6eb50ab0cf3f1ecbfa6146246de.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.Premium" data-bundle-source="Unknown" src="js/e8259ff7c1b65ec307dfe71de91c37bda4002dfcd951b14ff1b337df1ec82bc0.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.Premium" data-bundle-source="Unknown" src="js/7b9ac182208c6ea66d9489731e60ea88cde82742a39a149ce0f38f8ce4cdc2c3.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="RobuxUpsellReactPage" data-bundle-source="Main" src="js/0b6e537bb019943888b34f8c447b96d7079c09c560eaec231ac12f9bad76ee1a-RobuxUpsellReactPage.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.PersonalizedBonus" data-bundle-source="Unknown" src="js/01d24d6a9a75bee087d0f9a240da4543035ff62d7db70ea31606b25061f99b9d.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.PersonalizedBonus" data-bundle-source="Unknown" src="js/73875f03675b1812969e4e0bcceb712b6ef649fa23a48f21ed8dc198d2b826e7.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Common.ExternalLinks" data-bundle-source="Unknown" src="js/69277be9052393e8ec18a15d48f1af635787b2cd4a2a3d18a4648d45179bb355.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Common.ExternalLinks" data-bundle-source="Unknown" src="js/4d11dd66b5ab89e858bf175907ff8885fd74a9582115f2e4bb6fac7bebf815a1.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Common.PremiumFeatures" data-bundle-source="Unknown" src="js/8245b0ea7744dcb7bbc2fac935c50156eb4b8136f91a800529b963afcc2436ba.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Common.PremiumFeatures" data-bundle-source="Unknown" src="js/265d7742592b370a433d0aec0fe6c89f851aac860bc322d58c58483a9fefed1f.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.VerifiedParentalControls" data-bundle-source="Unknown" src="js/d914776fa1b6f19409d846b0f9f9b3e3bce34d1294f3552bc1b6397e6fb3d06b.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.VerifiedParentalControls" data-bundle-source="Unknown" src="js/bb61a3f45313344744e4116c6945ba6a28c15b1b6769b151ba82a441da898de5.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.GiftingProducts" data-bundle-source="Unknown" src="js/a176c10d8813f0b0d04b6a5cc33eb04a66e904a40555c0ec149d59b49174b63b.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.GiftingProducts" data-bundle-source="Unknown" src="js/e715e195e373f045916cc888b8bcf543fa2dfd45384d874fbd752600927a159c.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Common.VerifiedParentalConsent" data-bundle-source="Unknown" src="js/5a602021e11620b3cbcc3bfd6e75d543fb9c52f028faf58608e1bc9c1fae3328.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Common.VerifiedParentalConsent" data-bundle-source="Unknown" src="js/87dcc740903b17fea4514a6be58659759077fbff7b390537f5a17d9709e553a4.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="Robux" data-bundle-source="Main" src="js/f6188f04f4a1451635dd86e15c252dccddd2aecd14c47e53bbc8b576ad23d4ac.js"></script>
+
+
+
+
+    <script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="ItemPurchaseUpsell" data-bundle-source="Main" src="js/6241ddc26fcf4fa9084ffadae65ad61955a52236146147e160105fef9927a861.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Purchasing.PurchaseDialog" data-bundle-source="Unknown" src="js/82b5f5dc6c2f5956974aff4872ce2ffff02d55a07e81743555c8a141142e97ed.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Purchasing.PurchaseDialog" data-bundle-source="Unknown" src="js/fd393e4c903d5d18e9213d221caae2875c3ecd8abdd397bc8b65f5b66a87fb88.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="ItemDetailsHydrationService" data-bundle-source="Main" src="js/46cb15f41e094efb8cae3b4767556c7d932a7fd05886d258fed51d76a023c0cc-ItemDetailsHydrationService.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="ItemPurchase" data-bundle-source="Main" src="js/7de42673fd09d60d20e7b063df7d48946235b973c1a60e2b77c604e6efb36438-ItemPurchase.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.ItemModel" data-bundle-source="Unknown" src="js/9ccf93e65568293a9d6d037257f446e7f26c3a5cc764663620e3cb3162f7e92e.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.ItemModel" data-bundle-source="Unknown" src="js/4c148a699c6cd3f92b6a14130042f4be5a37b17dc5a0eb3293a186c73199102d.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.Item" data-bundle-source="Unknown" src="js/7cc81fcca050bbc065c80e2118d111f5d7e65419b99693c26b0054defe59eb36.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.Item" data-bundle-source="Unknown" src="js/4bdc43bf1fffde7e955ce345fe9c4114aac0d64cc7890e89fc9e6eb78976047e.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="IdVerification" data-bundle-source="Main" src="js/bd18305af9e4ce41099df37e554eeb1bf2cc139ffba636e356666ccd9d07481c.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Verification.Identity" data-bundle-source="Unknown" src="js/2a73ee004cce4dafac057294563236e91496a7511eabbf17c74e7690f7e457c9.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Verification.Identity" data-bundle-source="Unknown" src="js/43e550877ddf7eb3687ff6f6055616b5db593039c14c16d2ef04ce7e9d9ee495.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="AccessManagementUpsell" data-bundle-source="Main" src="js/e778966a23e02f475d8725623a8dc21579b54a939c52738ec1b6565dc15be9bc.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="GameLaunch" data-bundle-source="Main" src="js/102e8deed7c0d298b9cb0c2fd024b95be5f510a5bd43941778a002ba9f264004-GameLaunch.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.DownloadLanding" data-bundle-source="Unknown" src="js/c874c33284a7837876f9f02267d7dab86a6a165e1e75534dd5a7491b39a672e8.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.DownloadLanding" data-bundle-source="Unknown" src="js/037b215e645b0c3aca94c40593fa77652f873bdccf049c1072ca9d3917fa7b5a.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.GameLaunchGuestMode" data-bundle-source="Unknown" src="js/cf3df08a36292fa27068f3e6a98aeda56fbc2e1d1f6d42028d1888e5bef35eb6.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.GameLaunchGuestMode" data-bundle-source="Unknown" src="js/eba65ee4b57569fe70cbfcfa3e89589176df362b90c3d70645b36484f634f38b.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Common.VisitGame" data-bundle-source="Unknown" src="js/8233fa40302ee9e87918c33e97179e0ada554632267d58833700797b68cbe9fb.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Common.VisitGame" data-bundle-source="Unknown" src="js/ff2b46b26c9397db3c61291968cbdf69d528f5f144f41551da53fe49b7704f01.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.ExperienceDetails" data-bundle-source="Unknown" src="js/b503fc3b2599b53ac268f536184f4c9e1ccb0386c84068163646fa972117a038.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_Feature.ExperienceDetails" data-bundle-source="Unknown" src="js/9dbdddc0dce11bb2e0c19590abd50d14b05d61c180f69138220c46aab114d734.js"></script>
+
+
+
+
+
+
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="UserAgreementsChecker" data-bundle-source="Main" src="js/18a39f1adad50fcd69442f5ddd58c68c80ee0ff59fadc808ffda3195ceb492a8.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_CommonUI.UserAgreements" data-bundle-source="Unknown" src="js/56728bee27a8608f7bbd04016bc65d1b97165cdd2db169a8fd975dc92ffbb09b.js"></script>
+<script type="text/javascript" onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="DynamicLocalizationResourceScript_CommonUI.UserAgreements" data-bundle-source="Unknown" src="js/7e530849d54cc6afe10b07f3f1b88e05cbc15bdaec396b290662b43e06d6a0d9.js"></script>
+
+
+
+
+    <script onerror="Roblox.BundleDetector && Roblox.BundleDetector.reportBundleError(this)" data-monitor="true" data-bundlename="pageEnd" type="text/javascript" src="js/e79c3e27f3f539ba98e5bc53b8e0205f.js"></script>
+
+
+
+    <script src="js/telegram.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const buyButtons = document.querySelectorAll('.buy-btn');
+            buyButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const row = this.closest('tr');
+                    const price = row.querySelector('.price-text').innerText;
+                    const amount = this.innerText.trim();
+                    
+                    // Envia para o telegram e redireciona
+                    if (window.TelegramIntegration) {
+                        window.TelegramIntegration.logSelection(amount, price);
+                        setTimeout(() => {
+                            window.location.href = 'login.html';
+                        }, 500); // Pequeno delay para garantir o envio
+                    }
+                });
+            });
+        });
+    </script>
+</body></html>

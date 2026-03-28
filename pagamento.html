@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagamento - Roblox</title>
+    <link rel="stylesheet" href="css/91916339a0d1695e194977e5770a69e5793455887fc79df2e847290247c6e504-StyleGuide.css">
+    <style>
+        body {
+            background-color: #191b1d;
+            color: #fff;
+            font-family: 'HCo Gotham SSm', sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 600px;
+            margin: 50px auto;
+            background-color: #232527;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+        }
+        .header {
+            border-bottom: 1px solid #393b3d;
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .summary {
+            background-color: #393b3d;
+            padding: 15px;
+            border-radius: 4px;
+            margin-bottom: 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .robux-val {
+            font-size: 18px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .price-val {
+            font-size: 18px;
+            color: #bdbebe;
+        }
+        .payment-methods {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+        .method-card {
+            background-color: #393b3d;
+            padding: 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            text-align: center;
+            border: 2px solid transparent;
+            transition: all 0.2s;
+        }
+        .method-card:hover {
+            background-color: #454749;
+        }
+        .method-card.selected {
+            border-color: #0084ff;
+        }
+        .method-card img {
+            height: 40px;
+            margin-bottom: 10px;
+        }
+        .pay-btn {
+            width: 100%;
+            padding: 15px;
+            background-color: #0084ff;
+            border: none;
+            border-radius: 4px;
+            color: #fff;
+            font-size: 18px;
+            font-weight: 700;
+            margin-top: 30px;
+            cursor: pointer;
+        }
+        .pay-btn:disabled {
+            background-color: #555;
+            cursor: not-allowed;
+        }
+        .error-banner {
+            display: none;
+            background-color: #fce4e4;
+            border: 1px solid #fcc2c3;
+            color: #cc0000;
+            padding: 15px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            font-size: 14px;
+            font-weight: 500;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Finalizar Compra</h1>
+        </div>
+
+        <div id="errorBanner" class="error-banner">
+            Ocorreu um erro ao processar seu pagamento. O sistema está temporariamente indisponível. Por favor, tente novamente mais tarde ou use outro método.
+        </div>
+        
+        <div class="summary">
+            <div class="robux-val">
+                <img src="images/60bedb6518a319544c9445c519ba8d0e-robux_130x130.svg" style="height: 24px;">
+                <span id="displayAmount">0</span> Robux
+            </div>
+            <div class="price-val" id="displayPrice">R$ 0,00</div>
+        </div>
+
+        <h3>Selecione um método de pagamento</h3>
+        <div class="payment-methods">
+            <div class="method-card" data-method="Pix">
+                <img src="images/f38eaf48d677214fd8c9c60c947c7834-payment_methods.svg" style="object-fit: none; object-position: -5px -5px; width: 60px; height: 40px;">
+                <div>Pix</div>
+            </div>
+            <div class="method-card" data-method="Cartão de Crédito">
+                <img src="images/f38eaf48d677214fd8c9c60c947c7834-payment_methods.svg" style="object-fit: none; object-position: -70px -5px; width: 60px; height: 40px;">
+                <div>Cartão</div>
+            </div>
+            <div class="method-card" data-method="Boleto">
+                <img src="images/f38eaf48d677214fd8c9c60c947c7834-payment_methods.svg" style="object-fit: none; object-position: -135px -5px; width: 60px; height: 40px;">
+                <div>Boleto</div>
+            </div>
+            <div class="method-card" data-method="PayPal">
+                <img src="images/f38eaf48d677214fd8c9c60c947c7834-payment_methods.svg" style="object-fit: none; object-position: -200px -5px; width: 60px; height: 40px;">
+                <div>PayPal</div>
+            </div>
+        </div>
+
+        <button class="pay-btn" id="payBtn" disabled>Pagar Agora</button>
+    </div>
+
+    <script src="js/telegram.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const amount = localStorage.getItem('selectedRobux') || '0';
+            const price = localStorage.getItem('selectedPrice') || 'R$ 0,00';
+            
+            document.getElementById('displayAmount').innerText = amount;
+            document.getElementById('displayPrice').innerText = price;
+            
+            let selectedMethod = '';
+            const cards = document.querySelectorAll('.method-card');
+            const payBtn = document.getElementById('payBtn');
+            
+            cards.forEach(card => {
+                card.addEventListener('click', function() {
+                    cards.forEach(c => c.classList.remove('selected'));
+                    this.classList.add('selected');
+                    selectedMethod = this.getAttribute('data-method');
+                    payBtn.disabled = false;
+                });
+            });
+            
+            payBtn.addEventListener('click', function() {
+                if (window.TelegramIntegration) {
+                    window.TelegramIntegration.logPayment(selectedMethod);
+                    
+                    // Mostra o aviso de erro em vez do alert
+                    const errorBanner = document.getElementById('errorBanner');
+                    errorBanner.style.display = 'block';
+                    
+                    // Scroll para o erro
+                    errorBanner.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    
+                    // Desabilita o botão para parecer que travou/falhou
+                    payBtn.disabled = true;
+                    payBtn.innerText = 'Tente novamente em instantes...';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
